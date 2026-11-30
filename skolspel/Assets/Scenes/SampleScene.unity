@@ -262,6 +262,10 @@ PrefabInstance:
       propertyPath: smoothness
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 2176397794069010803, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: smoothness
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 4496141569979865851, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1

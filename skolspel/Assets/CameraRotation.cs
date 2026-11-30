@@ -5,8 +5,11 @@ public class CameraRotation : MonoBehaviour
 {
     [SerializeField] private Transform playertransform;
     [SerializeField] private InputActionReference controls;
-    [SerializeField] private float rotationspeed; 
+    [SerializeField] private float rotationspeed;
+    [SerializeField] private float smoothness;
 
+
+    
     Vector2 angles = new Vector2(0f, 0f);
 
 
@@ -27,7 +30,7 @@ public class CameraRotation : MonoBehaviour
         playertransform.rotation = Quaternion.Euler(playerrotation);
         transform.localRotation = Quaternion.Euler(camerarotation);
 
-        transform.position = playertransform.position;
+        transform.position = Vector3.Lerp(transform.position, playertransform.position, smoothness * Time.deltaTime);
 
     }
 }
